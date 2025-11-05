@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الشروط والأحكام - شركة زمزم</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>Z</text></svg>">
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/official.css">
+    <style>
+        .legal-page {
+            padding: 120px 0 80px;
+            min-height: 100vh;
+            background: var(--light);
+        }
+
+        .legal-container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background: var(--white);
+            padding: 60px;
+            border-radius: 25px;
+            box-shadow: var(--shadow-lg);
+            border: 1px solid rgba(0, 102, 204, 0.1);
+        }
+
+        .legal-header {
+            text-align: center;
+            margin-bottom: 50px;
+            padding-bottom: 40px;
+            border-bottom: 4px solid var(--primary);
+            position: relative;
+        }
+
+        .legal-header::after {
+            content: '';
+            position: absolute;
+            bottom: -4px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 100px;
+            height: 4px;
+            background: var(--gradient-primary);
+        }
+
+        .legal-header h1 {
+            font-size: 3rem;
+            font-weight: 900;
+            color: var(--dark);
+            margin-bottom: 20px;
+            letter-spacing: -1px;
+        }
+
+        .legal-header .update-date {
+            color: var(--gray);
+            font-size: 1.1rem;
+            font-weight: 600;
+            background: rgba(0, 102, 204, 0.05);
+            padding: 8px 20px;
+            border-radius: 25px;
+            display: inline-block;
+        }
+
+        /* Table of Contents */
+        .toc {
+            background: linear-gradient(135deg, rgba(0, 102, 204, 0.05) 0%, rgba(0, 212, 255, 0.05) 100%);
+            padding: 30px;
+            border-radius: 20px;
+            margin-bottom: 50px;
+            border-right: 5px solid var(--primary);
+        }
+
+        .toc h3 {
+            font-size: 1.5rem;
+            font-weight: 900;
+            color: var(--dark);
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .toc h3 i {
+            color: var(--primary);
+        }
+
+        .toc ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .toc li {
+            margin-bottom: 10px;
+        }
+
+        .toc a {
+            color: var(--gray);
+            text-decoration: none;
+            font-weight: 600;
+            transition: var(--transition);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            padding: 8px 0;
+        }
+
+        .toc a:hover {
+            color: var(--primary);
+            padding-right: 10px;
+        }
+
+        .toc a::before {
+            content: '📄';
+            font-size: 0.9rem;
+        }
+
+        .legal-content h2 {
+            font-size: 2rem;
+            font-weight: 900;
+            color: var(--dark);
+            margin: 60px 0 25px;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            padding-bottom: 15px;
+            border-bottom: 2px solid rgba(0, 102, 204, 0.1);
+        }
+
+        .legal-content h2::before {
+            content: '';
+            width: 6px;
+            height: 30px;
+            background: var(--gradient-primary);
+            border-radius: 3px;
+        }
+
+        .legal-content h3 {
+            font-size: 1.5rem;
+            font-weight: 800;
+            color: var(--primary);
+            margin: 35px 0 20px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .legal-content h3::before {
+            content: '▸';
+            color: var(--secondary);
+            font-weight: 900;
+        }
+
+        .legal-content p {
+            font-size: 1.1rem;
+            line-height: 2;
+            color: var(--gray);
+            margin-bottom: 25px;
+            text-align: justify;
+        }
+
+        .legal-content ul {
+            margin: 25px 0;
+            padding-right: 30px;
+        }
+
+        .legal-content ul li {
+            font-size: 1.1rem;
+            line-height: 2;
+            color: var(--gray);
+            margin-bottom: 15px;
+            position: relative;
+            padding-right: 30px;
+        }
+
+        .legal-content ul li::before {
+            content: '✓';
+            position: absolute;
+            right: 0;
+            color: var(--primary);
+            font-weight: 900;
+            font-size: 1.2rem;
+        }
+
+        .contact-box {
+            background: linear-gradient(135deg, rgba(0, 102, 204, 0.08) 0%, rgba(0, 212, 255, 0.08) 100%);
+            padding: 40px;
+            border-radius: 20px;
+            margin-top: 60px;
+            border-right: 6px solid var(--primary);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .contact-box::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 100px;
+            height: 100px;
+            background: radial-gradient(circle, rgba(0, 212, 255, 0.1) 0%, transparent 70%);
+            border-radius: 50%;
+            transform: translate(30px, -30px);
+        }
+
+        .contact-box h3 {
+            margin-top: 0;
+            font-size: 1.8rem;
+            font-weight: 900;
+            color: var(--dark);
+            margin-bottom: 25px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .contact-box h3 i {
+            color: var(--primary);
+        }
+
+        .contact-box ul {
+            margin: 0;
+            padding: 0;
+        }
+
+        .contact-box li {
+            margin-bottom: 15px;
+            font-size: 1.1rem;
+            color: var(--gray);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .contact-box li strong {
+            color: var(--dark);
+            font-weight: 700;
+        }
+
+        .contact-box li::before {
+            content: '📧';
+            font-size: 1.2rem;
+        }
+
+        .contact-box li:nth-child(2)::before {
+            content: '📞';
+        }
+
+        .contact-box li:nth-child(3)::before {
+            content: '📍';
+        }
+
+        /* Enhanced buttons */
+        .btn-professional {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            padding: 12px 25px;
+            background: var(--gradient-primary);
+            color: var(--white);
+            text-decoration: none;
+            border-radius: 30px;
+            font-weight: 700;
+            font-size: 1rem;
+            transition: var(--transition);
+            box-shadow: var(--shadow-md);
+            margin-top: 20px;
+        }
+
+        .btn-professional:hover {
+            transform: translateY(-3px);
+            box-shadow: var(--shadow-lg);
+        }
+
+        /* Section dividers */
+        .section-divider {
+            height: 1px;
+            background: linear-gradient(90deg, transparent 0%, rgba(0, 102, 204, 0.2) 50%, transparent 100%);
+            margin: 40px 0;
+        }
+
+        @media (max-width: 768px) {
+            .legal-page {
+                padding: 100px 0 60px;
+            }
+
+            .legal-container {
+                padding: 30px 20px;
+                margin: 0 15px;
+            }
+
+            .legal-header h1 {
+                font-size: 2.2rem;
+            }
+
+            .legal-content h2 {
+                font-size: 1.6rem;
+            }
+
+            .legal-content h3 {
+                font-size: 1.3rem;
+            }
+
+            .toc {
+                padding: 20px;
+            }
+
+            .contact-box {
+                padding: 25px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header class="main-header" id="header">
+        <nav class="navbar">
+            <div class="container nav-container">
+                <a href="official.html" class="logo">
+                    <div class="logo-icon">Z</div>
+                    <div class="logo-text">
+                        <span class="logo-name">زمزم</span>
+                        <span class="logo-subtitle">للصناعات الغذائية</span>
+                    </div>
+                </a>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="official.html" class="nav-link">الرئيسية</a></li>
+                    <li><a href="official.html#about" class="nav-link">من نحن</a></li>
+                    <li><a href="official.html#products" class="nav-link">منتجاتنا</a></li>
+                    <li><a href="official.html#contact" class="nav-link">اتصل بنا</a></li>
+                </ul>
+                <button class="mobile-toggle" id="mobileToggle">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+    <main class="legal-page">
+        <div class="container">
+            <div class="legal-container">
+                <header class="legal-header">
+                    <h1>الشروط والأحكام</h1>
+                    <p class="update-date">آخر تحديث: 5 نوفمبر 2024</p>
+                </header>
+                <div class="legal-content">
+                    <!-- Table of Contents -->
+                    <div class="toc">
+                        <h3><i class="fas fa-list"></i> جدول المحتويات</h3>
+                        <ul>
+                            <li><a href="#acceptance">1. قبول الشروط</a></li>
+                            <li><a href="#usage">2. استخدام الموقع</a></li>
+                            <li><a href="#products">3. المنتجات والخدمات</a></li>
+                            <li><a href="#ip">4. الملكية الفكرية</a></li>
+                            <li><a href="#disclaimer">5. إخلاء المسؤولية</a></li>
+                            <li><a href="#liability">6. تحديد المسؤولية</a></li>
+                            <li><a href="#modifications">7. التعديلات</a></li>
+                            <li><a href="#law">8. القانون الحاكم</a></li>
+                            <li><a href="#contact">تواصل معنا</a></li>
+                        </ul>
+                    </div>
+
+                    <section id="acceptance">
+                        <h2>1. قبول الشروط</h2>
+                        <p>باستخدامك لموقع شركة زمزم أو خدماتنا، فإنك توافق على الالتزام بهذه الشروط والأحكام. إذا كنت لا توافق على أي جزء من هذه الشروط، يرجى عدم استخدام موقعنا أو خدماتنا.</p>
+                    </section>
+                    <section id="usage">
+                        <h2>2. استخدام الموقع</h2>
+                        <h3>2.1 الترخيص المحدود</h3>
+                        <p>نمنحك ترخيصاً محدوداً وغير حصري وغير قابل للتحويل لاستخدام موقعنا للأغراض الشخصية أو التجارية المشروعة.</p>
+                        <h3>2.2 القيود</h3>
+                        <p>يُحظر عليك:</p>
+                        <ul>
+                            <li>استخدام الموقع لأي غرض غير قانوني</li>
+                            <li>محاولة الوصول غير المصرح به</li>
+                            <li>التدخل في عمل الموقع</li>
+                            <li>نسخ أو تعديل محتوى الموقع دون إذن</li>
+                        </ul>
+                    </section>
+
+                    <div class="section-divider"></div>
+
+                    <section id="products">
+                        <h2>3. المنتجات والخدمات</h2>
+                        <p>نسعى جاهدين لتقديم معلومات دقيقة عن منتجاتنا، ولكننا لا نضمن أن جميع المعلومات خالية من الأخطاء. نحتفظ بالحق في تعديل المنتجات والأسعار دون إشعار مسبق.</p>
+                    </section>
+
+                    <div class="section-divider"></div>
+
+                    <section id="ip">
+                        <h2>4. الملكية الفكرية</h2>
+                        <p>جميع المحتويات والعلامات التجارية والشعارات الموجودة على الموقع هي ملك لشركة زمزم وم حمية بموجب قوانين حقوق النشر والعلامات التجارية.</p>
+                    </section>
+
+                    <div class="section-divider"></div>
+
+                    <section id="disclaimer">
+                        <h2>5. إخلاء المسؤولية</h2>
+                        <p>نقدم الموقع "كما هو" و"كما هو متاح" دون أي ضمانات. لا نتحمل المسؤولية عن أي أضرار ناتجة عن استخدام الموقع.</p>
+                    </section>
+
+                    <div class="section-divider"></div>
+
+                    <section id="liability">
+                        <h2>6. تحديد المسؤولية</h2>
+                        <p>لن تتحمل شركة زمزم المسؤولية عن أي أضرار مباشرة أو غير مباشرة أو عرضية أو خاصة ناتجة عن استخدام أو عدم القدرة على استخدام الموقع.</p>
+                    </section>
+
+                    <div class="section-divider"></div>
+
+                    <section id="modifications">
+                        <h2>7. التعديلات</h2>
+                        <p>نحتفظ بالحق في تعديل هذه الشروط والأحكام في أي وقت. سيتم نشر أي تغييرات على هذه الصفحة مع تحديث تاريخ "آخر تحديث".</p>
+                    </section>
+
+                    <div class="section-divider"></div>
+
+                    <section id="law">
+                        <h2>8. القانون الحاكم</h2>
+                        <p>تخضع هذه الشروط والأحكام لقوانين الجمهورية اليمنية وتفسر وفقاً لها.</p>
+                    </section>
+                    <div class="contact-box" id="contact">
+                        <h3><i class="fas fa-envelope"></i> تواصل معنا</h3>
+                        <p>لأي استفسارات حول الشروط والأحكام، يرجى التواصل معنا عبر القنوات التالية:</p>
+                        <ul>
+                            <li><strong>البريد الإلكتروني:</strong> legal@zamzam.com</li>
+                            <li><strong>الهاتف:</strong> +967 123 456 789</li>
+                            <li><strong>العنوان:</strong> صنعاء، الجمهورية اليمنية</li>
+                        </ul>
+                        <a href="official.html#contact" class="btn-professional">
+                            <i class="fas fa-paper-plane"></i> أرسل رسالة
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+    <footer class="main-footer">
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2025 شركة زمزم. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+    <button class="back-to-top" id="backToTop"><i class="fas fa-arrow-up"></i></button>
+    <script src="js/official.js"></script>
+</body>
+</html>

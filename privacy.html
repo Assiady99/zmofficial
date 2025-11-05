@@ -1,0 +1,728 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    
+    <title>سياسة الخصوصية - شركة زمزم للصناعات الغذائية والمشروبات</title>
+    <meta name="description" content="سياسة الخصوصية وحماية البيانات الشخصية لشركة زمزم للصناعات الغذائية والمشروبات">
+    <meta name="robots" content="index, follow">
+    
+    <link rel="icon" type="image/png" sizes="32x32" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>Z</text></svg>">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="css/official.css">
+    
+    <style>
+        .legal-page {
+            padding: 120px 0 80px;
+            min-height: 100vh;
+            background: var(--light);
+        }
+
+        .legal-container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background: var(--white);
+            padding: 60px;
+            border-radius: 25px;
+            box-shadow: var(--shadow-lg);
+            border: 1px solid rgba(0, 102, 204, 0.1);
+        }
+
+        .legal-header {
+            text-align: center;
+            margin-bottom: 50px;
+            padding-bottom: 40px;
+            border-bottom: 4px solid var(--primary);
+            position: relative;
+        }
+
+        .legal-header::after {
+            content: '';
+            position: absolute;
+            bottom: -4px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 100px;
+            height: 4px;
+            background: var(--gradient-primary);
+        }
+
+        .legal-header h1 {
+            font-size: 3rem;
+            font-weight: 900;
+            color: var(--dark);
+            margin-bottom: 20px;
+            letter-spacing: -1px;
+        }
+
+        .legal-header .update-date {
+            color: var(--gray);
+            font-size: 1.1rem;
+            font-weight: 600;
+            background: rgba(0, 102, 204, 0.05);
+            padding: 8px 20px;
+            border-radius: 25px;
+            display: inline-block;
+        }
+
+        /* Table of Contents */
+        .toc {
+            background: linear-gradient(135deg, rgba(0, 102, 204, 0.05) 0%, rgba(0, 212, 255, 0.05) 100%);
+            padding: 30px;
+            border-radius: 20px;
+            margin-bottom: 50px;
+            border-right: 5px solid var(--primary);
+        }
+
+        .toc h3 {
+            font-size: 1.5rem;
+            font-weight: 900;
+            color: var(--dark);
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .toc h3 i {
+            color: var(--primary);
+        }
+
+        .toc ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .toc li {
+            margin-bottom: 10px;
+        }
+
+        .toc a {
+            color: var(--gray);
+            text-decoration: none;
+            font-weight: 600;
+            transition: var(--transition);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            padding: 8px 0;
+        }
+
+        .toc a:hover {
+            color: var(--primary);
+            padding-right: 10px;
+        }
+
+        .toc a::before {
+            content: '📄';
+            font-size: 0.9rem;
+        }
+
+        .legal-content h2 {
+            font-size: 2rem;
+            font-weight: 900;
+            color: var(--dark);
+            margin: 60px 0 25px;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            padding-bottom: 15px;
+            border-bottom: 2px solid rgba(0, 102, 204, 0.1);
+        }
+
+        .legal-content h2::before {
+            content: '';
+            width: 6px;
+            height: 30px;
+            background: var(--gradient-primary);
+            border-radius: 3px;
+        }
+
+        .legal-content h3 {
+            font-size: 1.5rem;
+            font-weight: 800;
+            color: var(--primary);
+            margin: 35px 0 20px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .legal-content h3::before {
+            content: '▸';
+            color: var(--secondary);
+            font-weight: 900;
+        }
+
+        .legal-content p {
+            font-size: 1.1rem;
+            line-height: 2;
+            color: var(--gray);
+            margin-bottom: 25px;
+            text-align: justify;
+        }
+
+        .legal-content ul {
+            margin: 25px 0;
+            padding-right: 30px;
+        }
+
+        .legal-content ul li {
+            font-size: 1.1rem;
+            line-height: 2;
+            color: var(--gray);
+            margin-bottom: 15px;
+            position: relative;
+            padding-right: 30px;
+        }
+
+        .legal-content ul li::before {
+            content: '✓';
+            position: absolute;
+            right: 0;
+            color: var(--primary);
+            font-weight: 900;
+            font-size: 1.2rem;
+        }
+
+        .contact-box {
+            background: linear-gradient(135deg, rgba(0, 102, 204, 0.08) 0%, rgba(0, 212, 255, 0.08) 100%);
+            padding: 40px;
+            border-radius: 20px;
+            margin-top: 60px;
+            border-right: 6px solid var(--primary);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .contact-box::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 100px;
+            height: 100px;
+            background: radial-gradient(circle, rgba(0, 212, 255, 0.1) 0%, transparent 70%);
+            border-radius: 50%;
+            transform: translate(30px, -30px);
+        }
+
+        .contact-box h3 {
+            margin-top: 0;
+            font-size: 1.8rem;
+            font-weight: 900;
+            color: var(--dark);
+            margin-bottom: 25px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .contact-box h3 i {
+            color: var(--primary);
+        }
+
+        .contact-box ul {
+            margin: 0;
+            padding: 0;
+        }
+
+        .contact-box li {
+            margin-bottom: 15px;
+            font-size: 1.1rem;
+            color: var(--gray);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .contact-box li strong {
+            color: var(--dark);
+            font-weight: 700;
+        }
+
+        .contact-box li::before {
+            content: '📧';
+            font-size: 1.2rem;
+        }
+
+        .contact-box li:nth-child(2)::before {
+            content: '📞';
+        }
+
+        .contact-box li:nth-child(3)::before {
+            content: '📍';
+        }
+
+        /* Enhanced buttons */
+        .btn-professional {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            padding: 12px 25px;
+            background: var(--gradient-primary);
+            color: var(--white);
+            text-decoration: none;
+            border-radius: 30px;
+            font-weight: 700;
+            font-size: 1rem;
+            transition: var(--transition);
+            box-shadow: var(--shadow-md);
+            margin-top: 20px;
+        }
+
+        .btn-professional:hover {
+            transform: translateY(-3px);
+            box-shadow: var(--shadow-lg);
+        }
+
+        /* Section dividers */
+        .section-divider {
+            height: 1px;
+            background: linear-gradient(90deg, transparent 0%, rgba(0, 102, 204, 0.2) 50%, transparent 100%);
+            margin: 40px 0;
+        }
+
+        @media (max-width: 768px) {
+            .legal-page {
+                padding: 100px 0 60px;
+            }
+
+            .legal-container {
+                padding: 30px 20px;
+                margin: 0 15px;
+            }
+
+            .legal-header h1 {
+                font-size: 2.2rem;
+            }
+
+            .legal-content h2 {
+                font-size: 1.6rem;
+            }
+
+            .legal-content h3 {
+                font-size: 1.3rem;
+            }
+
+            .toc {
+                padding: 20px;
+            }
+
+            .contact-box {
+                padding: 25px;
+            }
+        }
+    </style>
+    <style>
+        .legal-page {
+            padding: 120px 0 80px;
+            min-height: 100vh;
+            background: var(--light);
+        }
+        
+        .legal-container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: var(--white);
+            padding: 50px;
+            border-radius: 20px;
+            box-shadow: var(--shadow-md);
+        }
+        
+        .legal-header {
+            text-align: center;
+            margin-bottom: 40px;
+            padding-bottom: 30px;
+            border-bottom: 3px solid var(--primary);
+        }
+        
+        .legal-header h1 {
+            font-size: 2.5rem;
+            font-weight: 900;
+            color: var(--dark);
+            margin-bottom: 15px;
+        }
+        
+        .legal-header .update-date {
+            color: var(--gray);
+            font-size: 1rem;
+        }
+        
+        .legal-content h2 {
+            font-size: 1.8rem;
+            font-weight: 900;
+            color: var(--dark);
+            margin: 40px 0 20px;
+        }
+        
+        .legal-content h3 {
+            font-size: 1.4rem;
+            font-weight: 700;
+            color: var(--primary);
+            margin: 30px 0 15px;
+        }
+        
+        .legal-content p {
+            font-size: 1.05rem;
+            line-height: 1.9;
+            color: var(--gray);
+            margin-bottom: 20px;
+            text-align: justify;
+        }
+        
+        .legal-content ul {
+            margin: 20px 0;
+            padding-right: 25px;
+        }
+        
+        .legal-content ul li {
+            font-size: 1.05rem;
+            line-height: 1.9;
+            color: var(--gray);
+            margin-bottom: 12px;
+            position: relative;
+            padding-right: 25px;
+        }
+        
+        .legal-content ul li::before {
+            content: '✓';
+            position: absolute;
+            right: 0;
+            color: var(--primary);
+            font-weight: 900;
+        }
+        
+        .contact-box {
+            background: linear-gradient(135deg, rgba(0, 102, 204, 0.05) 0%, rgba(0, 212, 255, 0.05) 100%);
+            padding: 30px;
+            border-radius: 15px;
+            margin-top: 40px;
+            border-right: 4px solid var(--primary);
+        }
+        
+        .contact-box h3 {
+            margin-top: 0;
+        }
+        
+        @media (max-width: 768px) {
+            .legal-page {
+                padding: 100px 0 60px;
+            }
+            
+            .legal-container {
+                padding: 30px 20px;
+            }
+            
+            .legal-header h1 {
+                font-size: 2rem;
+            }
+            
+            .legal-content h2 {
+                font-size: 1.5rem;
+            }
+            
+            .legal-content h3 {
+                font-size: 1.2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header & Navigation -->
+    <header class="main-header" id="header" role="banner">
+        <nav class="navbar" role="navigation" aria-label="القائمة الرئيسية">
+            <div class="container nav-container">
+                <a href="official.html" class="logo" aria-label="الصفحة الرئيسية">
+                    <div class="logo-icon">Z</div>
+                    <div class="logo-text">
+                        <span class="logo-name">زمزم</span>
+                        <span class="logo-subtitle">للصناعات الغذائية</span>
+                    </div>
+                </a>
+                
+                <ul class="nav-menu" id="navMenu" role="menubar">
+                    <li role="none"><a href="official.html" class="nav-link" role="menuitem">الرئيسية</a></li>
+                    <li role="none"><a href="official.html#about" class="nav-link" role="menuitem">من نحن</a></li>
+                    <li role="none"><a href="official.html#products" class="nav-link" role="menuitem">منتجاتنا</a></li>
+                    <li role="none"><a href="official.html#contact" class="nav-link" role="menuitem">اتصل بنا</a></li>
+                </ul>
+
+                <button class="mobile-toggle" id="mobileToggle" aria-label="فتح القائمة" aria-expanded="false" aria-controls="navMenu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Legal Page Content -->
+    <main class="legal-page" role="main">
+        <div class="container">
+            <div class="legal-container">
+                <header class="legal-header">
+                    <h1>سياسة الخصوصية</h1>
+                    <p class="update-date">آخر تحديث: 5 نوفمبر 2024</p>
+                </header>
+
+                <div class="legal-content">
+                    <!-- Table of Contents -->
+                    <div class="toc">
+                        <h3><i class="fas fa-list"></i> جدول المحتويات</h3>
+                        <ul>
+                            <li><a href="#introduction">1. مقدمة</a></li>
+                            <li><a href="#collected-info">2. المعلومات التي نجمعها</a></li>
+                            <li><a href="#usage">3. كيفية استخدام معلوماتك</a></li>
+                            <li><a href="#protection">4. حماية معلوماتك</a></li>
+                            <li><a href="#cookies">5. ملفات تعريف الارتباط (Cookies)</a></li>
+                            <li><a href="#sharing">6. مشاركة المعلومات</a></li>
+                            <li><a href="#rights">7. حقوقك</a></li>
+                            <li><a href="#retention">8. الاحتفاظ بالبيانات</a></li>
+                            <li><a href="#children">9. خصوصية الأطفال</a></li>
+                            <li><a href="#links">10. الروابط لمواقع أخرى</a></li>
+                            <li><a href="#changes">11. التغييرات على سياسة الخصوصية</a></li>
+                            <li><a href="#compliance">12. الامتثال القانوني</a></li>
+                            <li><a href="#contact">تواصل معنا</a></li>
+                        </ul>
+                    </div>
+
+                    <section id="introduction">
+                        <h2>1. مقدمة</h2>
+                        <p>
+                            نحن في شركة زمزم للصناعات الغذائية والمشروبات نلتزم بحماية خصوصيتك والمحافظة على أمان معلوماتك الشخصية. توضح سياسة الخصوصية هذه كيفية جمعنا واستخدامنا وحمايتنا للمعلومات التي تقدمها لنا عند استخدام موقعنا الإلكتروني أو خدماتنا.
+                        </p>
+                    </section>
+
+                    <section>
+                        <h2>2. المعلومات التي نجمعها</h2>
+                        <h3>2.1 المعلومات الشخصية</h3>
+                        <p>قد نجمع المعلومات التالية:</p>
+                        <ul>
+                            <li>الاسم الكامل</li>
+                            <li>عنوان البريد الإلكتروني</li>
+                            <li>رقم الهاتف</li>
+                            <li>العنوان (إذا لزم الأمر)</li>
+                            <li>معلومات الشركة (للعملاء من الشركات)</li>
+                        </ul>
+
+                        <h3>2.2 المعلومات التقنية</h3>
+                        <p>قد نجمع أيضاً معلومات تقنية تلقائياً مثل:</p>
+                        <ul>
+                            <li>عنوان IP الخاص بك</li>
+                            <li>نوع المتصفح والإصدار</li>
+                            <li>نظام التشغيل</li>
+                            <li>صفحات الويب التي زرتها</li>
+                            <li>وقت وتاريخ الزيارة</li>
+                        </ul>
+                    </section>
+
+                    <section>
+                        <h2>3. كيفية استخدام معلوماتك</h2>
+                        <p>نستخدم المعلومات المجمعة للأغراض التالية:</p>
+                        <ul>
+                            <li>معالجة طلباتك واستفساراتك</li>
+                            <li>تحسين منتجاتنا وخدماتنا</li>
+                            <li>إرسال معلومات ترويجية (بموافقتك)</li>
+                            <li>تحليل استخدام الموقع لتحسين تجربة المستخدم</li>
+                            <li>الامتثال للالتزامات القانونية</li>
+                            <li>منع الاحتيال وتعزيز الأمان</li>
+                        </ul>
+                    </section>
+
+                    <section>
+                        <h2>4. حماية معلوماتك</h2>
+                        <p>
+                            نحن ملتزمون بضمان أمان معلوماتك. لمنع الوصول غير المصرح به أو الإفصاح، قمنا بتطبيق إجراءات فنية وتنظيمية مناسبة لحماية وتأمين المعلومات التي نجمعها عبر الإنترنت.
+                        </p>
+                        <ul>
+                            <li>تشفير البيانات باستخدام بروتوكولات SSL/TLS</li>
+                            <li>جدران حماية وأنظمة أمان متقدمة</li>
+                            <li>الوصول المحدود للمعلومات الشخصية</li>
+                            <li>نسخ احتياطية منتظمة للبيانات</li>
+                            <li>تدريب الموظفين على حماية البيانات</li>
+                        </ul>
+                    </section>
+
+                    <section>
+                        <h2>5. ملفات تعريف الارتباط (Cookies)</h2>
+                        <p>
+                            نستخدم ملفات تعريف الارتباط لتحسين تجربتك على موقعنا. ملفات تعريف الارتباط هي ملفات نصية صغيرة يتم تخزينها على جهازك. يمكنك اختيار قبول أو رفض ملفات تعريف الارتباط من خلال إعدادات المتصفح الخاص بك.
+                        </p>
+                        <h3>5.1 أنواع ملفات تعريف الارتباط</h3>
+                        <ul>
+                            <li><strong>ملفات تعريف ضرورية:</strong> مطلوبة لتشغيل الموقع</li>
+                            <li><strong>ملفات تعريف تحليلية:</strong> تساعدنا في فهم كيفية استخدام الزوار للموقع</li>
+                            <li><strong>ملفات تعريف وظيفية:</strong> تحسن تجربة المستخدم</li>
+                            <li><strong>ملفات تعريف إعلانية:</strong> تستخدم لعرض إعلانات ذات صلة</li>
+                        </ul>
+                    </section>
+
+                    <section id="sharing">
+                        <h2>6. مشاركة المعلومات</h2>
+                        <p>
+                            لا نبيع أو نؤجر أو نتاجر بمعلوماتك الشخصية لأطراف ثالثة. قد نشارك معلوماتك في الحالات التالية فقط:
+                        </p>
+                        <ul>
+                            <li>مع مقدمي الخدمات الموثوق بهم الذين يساعدوننا في تشغيل أعمالنا</li>
+                            <li>عندما يقتضي القانون ذلك أو للامتثال للإجراءات القانونية</li>
+                            <li>لحماية حقوقنا أو ممتلكاتنا أو سلامتنا أو سلامة الآخرين</li>
+                            <li>في حالة اندماج أو استحواذ أو بيع أصول</li>
+                        </ul>
+                    </section>
+
+                    <div class="section-divider"></div>
+
+                    <section id="rights">
+                        <h2>7. حقوقك</h2>
+                        <p>لديك الحق في:</p>
+                        <ul>
+                            <li>الوصول إلى معلوماتك الشخصية</li>
+                            <li>تصحيح أو تحديث معلوماتك</li>
+                            <li>حذف معلوماتك (الحق في النسيان)</li>
+                            <li>الاعتراض على معالجة معلوماتك</li>
+                            <li>تقييد معالجة معلوماتك</li>
+                            <li>نقل معلوماتك إلى مزود خدمة آخر</li>
+                            <li>سحب موافقتك في أي وقت</li>
+                        </ul>
+                    </section>
+
+                    <div class="section-divider"></div>
+
+                    <section id="retention">
+                        <h2>8. الاحتفاظ بالبيانات</h2>
+                        <p>
+                            نحتفظ بمعلوماتك الشخصية طالما كان ذلك ضرورياً لتحقيق الأغراض المحددة في هذه السياسة، ما لم تتطلب فترة احتفاظ أطول أو يسمح بها القانون. عندما لم تعد معلوماتك ضرورية، سنقوم بحذفها بشكل آمن أو إخفاء هويتها.
+                        </p>
+                    </section>
+
+                    <div class="section-divider"></div>
+
+                    <section id="children">
+                        <h2>9. خصوصية الأطفال</h2>
+                        <p>
+                            موقعنا غير موجه للأطفال دون سن 13 عاماً. لا نجمع عن عمد معلومات شخصية من الأطفال. إذا علمنا أننا جمعنا معلومات شخصية من طفل دون الحصول على موافقة الوالدين، سنتخذ خطوات لحذف هذه المعلومات.
+                        </p>
+                    </section>
+
+                    <div class="section-divider"></div>
+
+                    <section id="links">
+                        <h2>10. الروابط لمواقع أخرى</h2>
+                        <p>
+                            قد يحتوي موقعنا على روابط لمواقع أخرى. نحن غير مسؤولين عن سياسات الخصوصية أو محتوى هذه المواقع. ننصحك بقراءة سياسات الخصوصية الخاصة بكل موقع تزوره.
+                        </p>
+                    </section>
+
+                    <div class="section-divider"></div>
+
+                    <section id="changes">
+                        <h2>11. التغييرات على سياسة الخصوصية</h2>
+                        <p>
+                            قد نقوم بتحديث سياسة الخصوصية هذه من وقت لآخر. سنقوم بإخطارك بأي تغييرات جوهرية عن طريق نشر السياسة الجديدة على هذه الصفحة وتحديث تاريخ "آخر تحديث" في الأعلى. ننصحك بمراجعة هذه الصياسة بشكل دوري.
+                        </p>
+                    </section>
+
+                    <div class="section-divider"></div>
+
+                    <section id="compliance">
+                        <h2>12. الامتثال القانوني</h2>
+                        <p>
+                            نلتزم بجميع القوانين واللوائح المعمول بها فيما يتعلق بحماية البيانات والخصوصية في الجمهورية اليمنية والأنظمة الدولية ذات الصلة.
+                        </p>
+                    </section>
+
+                    <div class="contact-box" id="contact">
+                        <h3><i class="fas fa-shield-alt"></i> تواصل معنا</h3>
+                        <p>
+                            إذا كان لديك أي أسئلة حول سياسة الخصوصية هذه أو كيفية معالجة معلوماتك الشخصية، يرجى التواصل معنا عبر القنوات التالية:
+                        </p>
+                        <ul>
+                            <li><strong>البريد الإلكتروني:</strong> privacy@zamzam.com</li>
+                            <li><strong>الهاتف:</strong> +967 123 456 789</li>
+                            <li><strong>العنوان:</strong> صنعاء، الجمهورية اليمنية</li>
+                        </ul>
+                        <a href="official.html#contact" class="btn-professional">
+                            <i class="fas fa-paper-plane"></i> أرسل استفسار
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="main-footer" role="contentinfo">
+        <div class="footer-top">
+            <div class="container">
+                <div class="footer-grid">
+                    <div class="footer-col">
+                        <div class="footer-logo">
+                            <div class="logo-icon">💧</div>
+                            <h3>زمزم</h3>
+                        </div>
+                        <p>الرائدة في الصناعات الغذائية والمشروبات في اليمن</p>
+                    </div>
+
+                    <div class="footer-col">
+                        <h4>روابط سريعة</h4>
+                        <ul>
+                            <li><a href="official.html">الرئيسية</a></li>
+                            <li><a href="official.html#about">من نحن</a></li>
+                            <li><a href="official.html#products">منتجاتنا</a></li>
+                            <li><a href="official.html#contact">اتصل بنا</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-col">
+                        <h4>معلومات قانونية</h4>
+                        <ul>
+                            <li><a href="privacy.html">سياسة الخصوصية</a></li>
+                            <li><a href="terms.html">الشروط والأحكام</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-col">
+                        <h4>تابعنا</h4>
+                        <div class="social-links">
+                            <a href="#" class="social-link" aria-label="فيسبوك">
+                                <i class="fab fa-facebook-f"></i>
+                            </a>
+                            <a href="#" class="social-link" aria-label="تويتر">
+                                <i class="fab fa-twitter"></i>
+                            </a>
+                            <a href="#" class="social-link" aria-label="إنستغرام">
+                                <i class="fab fa-instagram"></i>
+                            </a>
+                            <a href="#" class="social-link" aria-label="لينكد إن">
+                                <i class="fab fa-linkedin-in"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2025 شركة زمزم للصناعات الغذائية والمشروبات. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop" aria-label="العودة للأعلى">
+        <i class="fas fa-arrow-up" aria-hidden="true"></i>
+    </button>
+
+    <script src="js/official.js"></script>
+</body>
+</html>
